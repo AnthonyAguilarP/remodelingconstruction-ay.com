@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&Y REMODELING CONSTRUCTION - Excellence in Construction</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#home">
+                    <img src="src/img/A&y (1).svg" alt="A&Y REMODELING CONSTRUCTION Logo" class="logo-image">
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <!-- Language Switcher -->
+                <div class="language-switcher">
+                    <button class="language-btn active" data-lang="en">EN</button>
+                    <button class="language-btn" data-lang="es">ES</button>
+                </div>
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <div class="mobile-controls">
+                <!-- Language Switcher for Mobile -->
+                <div class="language-switcher">
+                    <button class="language-btn active" data-lang="en">EN</button>
+                    <button class="language-btn" data-lang="es">ES</button>
+                </div>
+                <button class="mobile-menu-btn">
+                    <span class="menu-icon">&#9776;</span>
+                    <span class="close-icon hidden">&#10005;</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav hidden">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About Us</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero-section">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-slide active">
+                    <img src="src/img/2.png" alt="Framing">
+                </div>
+                <div class="carousel-slide">
+                    <img src="src/img/3.png" alt="Decks">
+                </div>
+                <div class="carousel-slide">
+                    <img src="src/img/1.png" alt="Roofing">
+                </div>
+            </div>
+            
+            <button class="carousel-btn prev-btn">&lt;</button>
+            <button class="carousel-btn next-btn">&gt;</button>
+            
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>We build more than structures, <span class="gold-text">we build dreams</span></h1>
+                <p>Quality that lasts, trust that builds. Your vision, our mission. Where others see blueprints, we see the future.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Free Estimates <span class="icon-right">&#8250;</span></a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About <span class="gold-text">Us</span></h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="src/img/A&y (1).svg" alt="About our company">
+                </div>
+                <div class="about-text">
+                    <h3>Our History</h3>
+                    <p>At A&Y REMODELING CONSTRUCTION, we are dedicated to transforming spaces and creating dream homes. Our passion for construction and commitment to excellence has positioned us as leaders in the industry.</p>
+                    <p>We offer complete construction and remodeling services, from initial design to project completion. Our team of highly trained professionals works with dedication and attention to detail to ensure exceptional results in every project.</p>
+
+                    <div class="language-payment">
+                        <div class="language">
+                            <h4>Languages</h4>
+                            <p><i class="fas fa-language"></i> Spanish and English</p>
+                        </div>
+                        <div class="payment">
+                            <h4>Payment Methods</h4>
+                            <div class="payment-methods">
+                                <span><i class="fas fa-money-bill-wave"></i> Cash</span>
+                                <span><i class="fas fa-money-check"></i> Check</span>
+                                <span><i class="fas fa-mobile-alt"></i> Zelle</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <p>Satisfaction</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4><i class="fas fa-tools"></i></h4>
+                            <p>Professionalism</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4><i class="fas fa-medal"></i></h4>
+                            <p>Quality</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4><i class="fas fa-handshake"></i></h4>
+                            <p>Trust</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="gold-text">Services</span></h2>
+                <div class="section-divider"></div>
+                <p>We offer a wide range of construction services to meet all your needs.</p>
+            </div>
+
+            <div class="services-tabs">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="framing">Framing</button>
+                    <button class="tab-btn" data-tab="decks">Decks</button>
+                    <button class="tab-btn" data-tab="siding">Siding</button>
+                    <button class="tab-btn" data-tab="windows">Windows</button>
+                    <button class="tab-btn" data-tab="roofing">Roofing</button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane active" id="framing">
+                        <div class="service-detail">
+                            <div class="service-image">
+                                <img src="src/img/4.jpg" alt="Framing">
+                            </div>
+                            <div class="service-text">
+                                <h3>Framing</h3>
+                                <p>We specialize in high-precision structural framing, providing the solid foundation your project needs to grow with safety, efficiency, and durability. In every cut, nail, and measurement, we build trust.</p>
+                                <p>Framing is not just the skeleton of a construction, it's the heart that supports every plan, every idea, and every dream. Our commitment is to provide resistant, exact structures made to last.</p>
+                                <p>From the first nail to the last panel, our framing team transforms blueprints into real, solid, and safe structures. We work with passion, precision, and professionalism to ensure your project is built on an impeccable foundation.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="decks">
+                        <div class="service-detail">
+                            <div class="service-image">
+                                <img src="src/img/5.png" alt="Decks">
+                            </div>
+                            <div class="service-text">
+                                <h3>Decks</h3>
+                                <p>We transform your outdoor space into a place for gathering, relaxation, and style. Our decks combine design, durability, and impeccable finishes so you can enjoy every corner of your outdoor home.</p>
+                                <p>We build custom decks that not only beautify your property but also add value, functionality, and warmth to your lifestyle. We design with comfort, aesthetics, and resistance to the passage of time in mind.</p>
+                                <p>A good deck is not just built, it's designed to be lived in. With high-quality materials and expert craftsmanship, we create durable outdoor spaces that invite sharing, relaxation, and maximum enjoyment.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="siding">
+                        <div class="service-detail">
+                            <div class="service-image">
+                                <img src="src/img/6.png" alt="Siding">
+                            </div>
+                            <div class="service-text">
+                                <h3>Siding</h3>
+                                <p>We protect what's most important: your home. Our siding service not only improves the appearance of your home but also guarantees an efficient barrier against weather, moisture, and the passage of time. Style and resistance in every panel.</p>
+                                <p>Siding is much more than a covering; it's an investment in durability, efficiency, and beauty. With high-quality materials and precise installation, we transform your facade into a statement of style and protection.</p>
+                                <p>Every home has a story to tell from the outside. With our siding service, we ensure that first impression is impeccable, modern, and lasting. Because every detail matters, we start from the outside in.</p>
+                                <p>We offer siding solutions that combine aesthetics, resistance, and low maintenance. Whether you're looking to renovate your home or protect a new construction, we have the ideal option for every style and need.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="windows">
+                        <div class="service-detail">
+                            <div class="service-image">
+                                <img src="src/img/7.png" alt="Windows">
+                            </div>
+                            <div class="service-text">
+                                <h3>Windows</h3>
+                                <p>Our windows not only illuminate your home but also protect it. Designed to offer thermal insulation, energy efficiency, and elegance, our window solutions provide comfort, savings, and style in every corner.</p>
+                                <p>Replacing your windows is more than an aesthetic improvement: it's an investment in efficiency, security, and well-being. With high-performance technology, durable materials, and custom finishes, we transform your home from the inside out.</p>
+                                <p>We create spaces full of light, comfort, and tranquility. Our window installation service offers customized solutions that combine modern design, energy efficiency, and weather resistance.</p>
+                                <p>Installing new windows is renewing the way your home breathes, illuminates, and protects itself. We offer innovative systems that improve energy efficiency, reduce outside noise, and increase the value of your property.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="roofing">
+                        <div class="service-detail">
+                            <div class="service-image">
+                                <img src="src/img/8.png" alt="Roofing">
+                            </div>
+                            <div class="service-text">
+                                <h3>Roofing</h3>
+                                <p>A quality roof not only protects your home, it defines it. Our roofing service combines premium materials, professional installation, and attention to every detail to provide you with peace of mind, efficiency, and impeccable aesthetics.</p>
+                                <p>Your roof is the first line of defense against the weather. That's why, in every roofing project, we offer resistant, durable solutions adapted to the most demanding conditions. Safety, efficiency, and style, all in one structure.</p>
+                                <p>Every roof we install is designed to last, resist, and beautify. We use advanced technology and certified materials to ensure your investment is protected for decades.</p>
+                                <p>Roofing is not just a necessity, it's an opportunity to elevate the value, efficiency, and appearance of your property. Whether it's a new installation or replacement, we work with precision and commitment in every layer.</p>
+                                <p>We know that a good roof is not noticed, but felt. Our specialized roofing team offers solutions that insulate, protect, and improve home comfort, without compromising design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="src/img/9.png" alt="Framing">
+                    </div>
+                    <div class="service-content">
+                        <h3>Framing</h3>
+                        <p>Solid and precise structures that form the foundation of your project. We build with safety and durability.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="src/img/10.png" alt="Decks">
+                    </div>
+                    <div class="service-content">
+                        <h3>Decks</h3>
+                        <p>Custom outdoor spaces that combine style, functionality, and durability for outdoor enjoyment.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="src/img/11.png" alt="Siding">
+                    </div>
+                    <div class="service-content">
+                        <h3>Siding</h3>
+                        <p>Coverings that protect and beautify your home, offering weather resistance and low maintenance.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="src/img/12.png" alt="Windows">
+                    </div>
+                    <div class="service-content">
+                        <h3>Windows</h3>
+                        <p>High-efficiency windows that improve lighting, insulation, and aesthetics of your home.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="src/img/13.png" alt="Construction">
+                    </div>
+                    <div class="service-content">
+                        <h3>Construction</h3>
+                        <p>Complete construction services with attention to detail and commitment to quality.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="src/img/14.jpg" alt="Roofing">
+                    </div>
+                    <div class="service-content">
+                        <h3>Roofing</h3>
+                        <p>Durable and efficient roofs that protect your investment and improve the energy efficiency of your home.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-40">
+                <a href="#contact" class="btn btn-primary">Request Free Estimate <span class="icon-right">&#8250;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="gold-text">Gallery</span></h2>
+                <div class="section-divider"></div>
+                <p>Explore some of our recent projects that showcase our expertise and quality of work.</p>
+            </div>
+
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="framing">Framing</button>
+                <button class="filter-btn" data-filter="decks">Decks</button>
+                <button class="filter-btn" data-filter="siding">Siding</button>
+                <button class="filter-btn" data-filter="windows">Windows</button>
+                <button class="filter-btn" data-filter="roofing">Roofing</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="framing">
+                    <img src="src/img/15.png" alt="Framing Project 1">
+                    <div class="gallery-overlay">
+                        <h3>Residential Framing</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="decks">
+                    <img src="src/img/16.png" alt="Deck Project 1">
+                    <div class="gallery-overlay">
+                        <h3>Custom Deck</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="siding">
+                    <img src="src/img/17.png" alt="Siding Project 1">
+                    <div class="gallery-overlay">
+                        <h3>Modern Siding</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="windows">
+                    <img src="src/img/18.png" alt="Windows Project 1">
+                    <div class="gallery-overlay">
+                        <h3>Efficient Windows</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="roofing">
+                    <img src="src/img/19.png" alt="Roofing Project 1">
+                    <div class="gallery-overlay">
+                        <h3>Residential Roof</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="framing">
+                    <img src="src/img/20.png" alt="Framing Project 2">
+                    <div class="gallery-overlay">
+                        <h3>Commercial Framing</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="decks">
+                    <img src="src/img/21.png" alt="Deck Project 2">
+                    <div class="gallery-overlay">
+                        <h3>Deck</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="siding">
+                    <img src="src/img/22.png" alt="Siding Project 2">
+                    <div class="gallery-overlay">
+                        <h3>Classic Siding</h3>
+                        <p>Richmond, VA</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lightbox" id="lightbox">
+                <span class="lightbox-close">&times;</span>
+                <img class="lightbox-content" id="lightbox-img">
+                <div class="lightbox-caption"></div>
+                <button class="lightbox-prev">&lt;</button>
+                <button class="lightbox-next">&gt;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Map -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header light">
+                <h2>Contact <span class="gold-text">and Location</span></h2>
+                <div class="section-divider"></div>
+                <p>Ready to start your project? Contact us today for a free consultation and estimate.</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(804) 309-1766</p>
+                            <p>(571) 666-2473</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>calderongutierreznpdg12@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>3311 RITTER ST RICHMOND VA 23234</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Always available to serve you</p>
+                        </div>
+                    </div>
+
+                    <h3>Payment Methods</h3>
+                    <div class="payment-methods-large">
+                        <div class="payment-method">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Cash</span>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-money-check"></i>
+                            <span>Check</span>
+                        </div>
+                        <div class="payment-method">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Zelle</span>
+                        </div>
+                    </div>
+
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61560234487839" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/18043091766" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://wa.me/15716662473" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <h3>Find Us</h3>
+                    <div class="map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3164.1384499550384!2d-77.4463612!3d37.5209199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b111c81eb88fb9%3A0x7b4e3d9d2a2c5c0!2s3311%20Ritter%20St%2C%20Richmond%2C%20VA%2023234!5e0!3m2!1sen!2sus!4v1716151424000!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Estimate Banner -->
+    <section class="estimate-banner">
+        <div class="container">
+            <div class="estimate-content">
+                <h2>Need an estimate for your project?</h2>
+                <p>We offer completely free estimates. Contact us today.</p>
+                <div class="estimate-phones">
+                    <a href="tel:8043091766" class="phone-link">
+                        <i class="fas fa-phone"></i> (804) 309-1766
+                    </a>
+                    <a href="tel:5716662473" class="phone-link">
+                        <i class="fas fa-phone"></i> (571) 666-2473
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2><span class="gold-text">A&Y</span> REMODELING CONSTRUCTION</h2>
+                    <p>We build more than structures, we build dreams</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; <span id="currentYear"></span> A&Y REMODELING CONSTRUCTION. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="src/js/language.js"></script>
+    <script src="src/js/script.js"></script>
+</body>
+</html>
